@@ -1,0 +1,39 @@
+# Environment
+.env
+.env.local
+.env.*.local
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+
+# Build artifacts
+build/
+dist/
+
+# Data / caches
+backend/data/cache/
+backend/data/processed/
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+*.log
